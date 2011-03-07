@@ -1,0 +1,48 @@
+
+(this is mostly just for me)
+
+## Setting up a new locale....  
+
+    # make the new subdomain.. cd into it.
+    git clone git://github.com/nimbupani/html5boilerplate-site.git
+    cd html5boilerplate-site
+    make build
+    cd ..
+    nano .htaccess
+
+
+       # put this shit in it
+       RewriteEngine On
+       RewriteCond $1 !^html5boilerplate-site/build/en_US/
+       RewriteRule ^(.*)$ /html5boilerplate-site/build/en_US/$1 [L]
+
+      # and match the locale folder to the one of these
+      # LANGUAGES="en_US,de_DE,it,pt_BR,fr_FR,nl,he,sr,ru,es,ro_RO,ja"
+      # from:   github.com/nimbupani/html5boilerplate-site/blob/master/Makefile#L10
+
+    # kay you're all set
+
+
+
+## Updating all the sites.
+
+    # do all the locales
+    cd br.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+    cd br.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+    cd de.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+    cd fr.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+    cd he.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+    cd it.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+    cd jp.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+    cd nl.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+    cd ru.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+    cd ro.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+    cd sr.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+
+    # english last
+    cd html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+
+    # optionally update the demo site 
+    cd demo.html5boilerplate.com/html5-boilerplate  && git up && cd ../../
+
+
