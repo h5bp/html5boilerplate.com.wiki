@@ -1,4 +1,3 @@
-
 (this is mostly just for me)
 
 ## Setting up a new locale....  
@@ -39,8 +38,12 @@
     cd ro.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
     cd sr.html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
 
-    # english last
-    cd html5boilerplate.com/html5boilerplate-site/ && git up && make build && cd ../../
+    # english last (including docs)
+    cd html5boilerplate.com/html5boilerplate-site/ 
+    git up
+    git submodule init && git submodule update
+    make build && cd ../../
+    
 
     # optionally update the demo site 
     cd demo.html5boilerplate.com/html5-boilerplate  && git up && cd ../../
