@@ -48,4 +48,7 @@
     # optionally update the demo site 
     cd demo.html5boilerplate.com/html5-boilerplate  && git up && cd ../../
 
+## updating the docs
 
+    # has to happen from -site folder
+    cd src/docs/wiki-upstream/ && git pull origin master && cd ../../.. && make build
