@@ -8,27 +8,27 @@
      <tr>
         <td>Dutch</td>
         <td>[[nl|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/nl/LC_MESSAGES/messages.po]]</td>
-        <td> [[Mathias Bynens|https://github.com/mathiasbynens]], [[Niels Bom|https://github.com/nielsbom]]</td>
+        <td> [[Mathias Bynens|https://github.com/mathiasbynens]], [[Niels Bom|https://github.com/nielsbom]] - OUT OF DATE</td>
      </tr>
      <tr>
         <td>French</td>
         <td>[[fr_FR|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/fr_FR/LC_MESSAGES/messages.po]]</td>
-        <td> [[Zee-Julien|https://github.com/Zee-Julien]]</td>
+        <td> [[Zee-Julien|https://github.com/Zee-Julien]] - OUT OF DATE</td>
      </tr>
      <tr>
         <td>German</td>
         <td>[[de_DE|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/de_DE/LC_MESSAGES/messages.po]]</td>
-        <td> Julian Wachholz, [[lenzcom|https://github.com/lenzcom]], [[Mike West|https://github.com/mikewest]]</td>
+        <td> Julian Wachholz, [[lenzcom|https://github.com/lenzcom]], [[Mike West|https://github.com/mikewest]] - OUT OF DATE</td>
      </tr>
      <tr>
         <td>Hebrew</td>
         <td>[[he|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/he/LC_MESSAGES/messages.po]]</td>
-        <td>[[nlogax|https://github.com/nlogax]]</td>
+        <td>[[Lavi Perchik|https://github.com/laviperchik]] - OUT OF DATE</td>
      </tr>
      <tr>
         <td>Italian</td>
         <td>[[it|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/it/LC_MESSAGES/messages.po]]</td>
-        <td>[[Giulia Alfonsi|https://github.com/electricg]], [[skill83|https://github.com/skill83]]</td>
+        <td>[[Giulia Alfonsi|https://github.com/electricg]], [[skill83|https://github.com/skill83]] - OUT OF DATE</td>
      </tr>
      <tr>
         <td>Japanese</td>
@@ -38,7 +38,7 @@
      <tr>
         <td>Portuguese (Brazil)</td>
         <td>[[pt_BR|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/pt_BR/LC_MESSAGES/messages.po]]</td>
-        <td> [[Ricardo Tomasi|https://github.com/ricardobeat]], [[Sean Caetano Martin|https://github.com/xonecas]]</td>
+        <td> [[Ricardo Tomasi|https://github.com/ricardobeat]], [[Sean Caetano Martin|https://github.com/xonecas]] - OUT OF DATE</td>
      </tr>
      <tr>
         <td>Romanian</td>
@@ -49,17 +49,17 @@
         <tr>
         <td>Russian</td>
         <td>[[ru|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/ru/LC_MESSAGES/messages.po]]</td>
-        <td> [[Anton Kovalyov|https://github.com/antonkovalyov]]</td>
+        <td> [[Anton Kovalyov|https://github.com/antonkovalyov]] - OUT OF DATE</td>
       </tr>
       <tr>
         <td>Serbian</td>
         <td>[[sr|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/sr/LC_MESSAGES/messages.po]]</td>
-        <td> [[Milos Gavrilovic|https://github.com/GaVrA]]</td>
+        <td> [[Milos Gavrilovic|https://github.com/GaVrA]] - OUT OF DATE</td>
      </tr>
      <tr>
         <td>Spanish</td>
         <td>[[es|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/es/LC_MESSAGES/messages.po]]</td>
-        <td> [[jorge-vitrubio|https://github.com/jorge-vitrubio]]</td>
+        <td> [[jorge-vitrubio|https://github.com/jorge-vitrubio]], [[Gonzalo González Mora|https://github.com/gonzalogm]]</td>
      </tr>
   </tbody>
 </table>
