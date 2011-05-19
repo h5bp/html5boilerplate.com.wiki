@@ -28,12 +28,12 @@
      <tr>
         <td>Italian</td>
         <td>[[it|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/it/LC_MESSAGES/messages.po]]</td>
-        <td>[[Giulia Alfonsi|https://github.com/electricg]], [[skill83|https://github.com/skill83]] - OUT OF DATE</td>
+        <td>[[Giulia Alfonsi|https://github.com/electricg]], [[skill83|https://github.com/skill83]]</td>
      </tr>
      <tr>
         <td>Japanese</td>
         <td>[[ja|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/ja/LC_MESSAGES/messages.po]]</td>
-        <td> [[Yuya Saito|https://github.com/studiomohawk]]</td>
+        <td> [[Yuya Saito|https://github.com/studiomohawk]] - INCOMPLETE</td>
      </tr>
      <tr>
         <td>Portuguese (Brazil)</td>
@@ -59,7 +59,7 @@
      <tr>
         <td>Spanish</td>
         <td>[[es|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/es/LC_MESSAGES/messages.po]]</td>
-        <td> [[jorge-vitrubio|https://github.com/jorge-vitrubio]], [[Gonzalo González Mora|https://github.com/gonzalogm]]</td>
+        <td> [[jorge-vitrubio|https://github.com/jorge-vitrubio]], [[Gonzalo González Mora|https://github.com/gonzalogm]], [[(Guillermo Pascual|https://github.com/pasku]]</td>
      </tr>
   </tbody>
 </table>
