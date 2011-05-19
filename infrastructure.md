@@ -12,8 +12,8 @@
 
        # put this shit in it
        RewriteEngine On
-       RewriteCond $1 !^html5boilerplate-site/build/en_US/
-       RewriteRule ^(.*)$ /html5boilerplate-site/build/en_US/$1 [L]
+       RewriteCond $1 !^html5boilerplate-site/built/en/
+       RewriteRule ^(.*)$ /html5boilerplate-site/built/en/$1 [L]
 
       # and match the locale folder to the one of these
       # LANGUAGES="en_US,de_DE,it,pt_BR,fr_FR,nl,he,sr,ru,es,ro_RO,ja"
