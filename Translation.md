@@ -61,6 +61,11 @@
         <td>[[es|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/es/LC_MESSAGES/messages.po]]</td>
         <td> [[jorge-vitrubio|https://github.com/jorge-vitrubio]], [[Gonzalo González Mora|https://github.com/gonzalogm]], [[Guillermo Pascual|https://github.com/pasku]]</td>
      </tr>
+     <tr>
+        <td>Chinese</td>
+        <td>[[cn_PRC|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/cn_PRC/messages.po]]</td>
+        <td> [[Shichuan|https://github.com/shichuan]] - INCOMPLETE</td>
+     </tr>
   </tbody>
 </table>
 
