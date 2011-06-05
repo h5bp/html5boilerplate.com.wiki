@@ -6,6 +6,11 @@
   </thead>
   <tbody>
      <tr>
+        <td>Danish</td>
+        <td>Not done yet.</td>
+        <td>[[Daniel Hemmingsen|https://github.com/demenza]] - UNDERWAY</td>
+     </tr>
+     <tr>
         <td>Dutch</td>
         <td>[[nl|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/nl/LC_MESSAGES/messages.po]]</td>
         <td> [[Mathias Bynens|https://github.com/mathiasbynens]], [[Niels Bom|https://github.com/nielsbom]] - OUT OF DATE</td>
