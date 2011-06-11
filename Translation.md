@@ -7,8 +7,8 @@
   <tbody>
      <tr>
         <td>Danish</td>
-        <td>Not done yet.</td>
-        <td>[[Daniel Hemmingsen|https://github.com/demenza]] - UNDERWAY</td>
+        <td>da_DK</td>
+        <td>[[Daniel Hemmingsen|https://github.com/demenza]] - UNDERWAY (Completion: 25%)</td>
      </tr>
      <tr>
         <td>Dutch</td>
