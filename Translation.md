@@ -7,11 +7,11 @@
   <tbody>
      <tr>
         <td>Danish</td>
-        <td>da_DK</td>
+        <td>[[da_DK|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/da_DK/LC_MESSAGES/messages.po]]</td>
         <td>[[Daniel Hemmingsen|https://github.com/demenza]] - UNDERWAY (Completion: 25%)</td>
      </tr>
      <tr>
-        <td>Dutch</td>
+       <td>Dutch</td>
         <td>[[nl|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/nl/LC_MESSAGES/messages.po]]</td>
         <td> [[Mathias Bynens|https://github.com/mathiasbynens]], [[Niels Bom|https://github.com/nielsbom]] - OUT OF DATE</td>
      </tr>
