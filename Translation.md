@@ -27,7 +27,7 @@
         <td>[[http://i.imgur.com/vZjRb.png]]</td>
         <td>French</td>
         <td>[[fr_FR|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/fr_FR/LC_MESSAGES/messages.po]]</td>
-        <td> [[Zee-Julien|https://github.com/Zee-Julien]] - OUT OF DATE</td>
+        <td>[[Zee-Julien|https://github.com/Zee-Julien]] - OUT OF DATE</td>
      </tr>
      <tr>
         <td>[[http://i.imgur.com/TbLXL.png]]</td>
@@ -51,38 +51,38 @@
         <td>[[http://i.imgur.com/dTBjb.png]]</td>
         <td>Japanese</td>
         <td>[[ja|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/ja/LC_MESSAGES/messages.po]]</td>
-        <td> [[Yuya Saito|https://github.com/studiomohawk]] - INCOMPLETE</td>
+        <td>[[Yuya Saito|https://github.com/studiomohawk]] - INCOMPLETE</td>
      </tr>
      <tr>
         <td>[[http://i.imgur.com/g5L7k.png]]</td>
         <td>Portuguese (Brazil)</td>
         <td>[[pt_BR|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/pt_BR/LC_MESSAGES/messages.po]]</td>
-        <td>[[Ricardo Tomasi|https://github.com/ricardobeat]], [[Sean Caetano Martin|https://github.com/xonecas]] - OUT OF DATE</td>
+        <td>[[Marcos Coelho|https://github.com/marcoscoelho]]</td>
      </tr>
      <tr>
         <td>[[http://i.imgur.com/DvLNh.png]]</td>
         <td>Romanian</td>
         <td>[[ro_RO|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/ro_RO/LC_MESSAGES/messages.po]]</td>
-        <td> [[alrra|https://github.com/alrra]]</td>
+        <td>[[alrra|https://github.com/alrra]]</td>
      </tr>
       </tr>
         <tr>
           <td>[[http://i.imgur.com/d1cTa.png]]</td>
           <td>Russian</td>
           <td>[[ru|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/ru/LC_MESSAGES/messages.po]]</td>
-          <td> [[Anton Kovalyov|https://github.com/antonkovalyov]] - OUT OF DATE</td>
+          <td>[[Anton Kovalyov|https://github.com/antonkovalyov]] - OUT OF DATE</td>
       </tr>
       <tr>
         <td>[[http://i.imgur.com/Pu4RV.png]]</td>
         <td>Serbian</td>
         <td>[[sr|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/sr/LC_MESSAGES/messages.po]]</td>
-        <td> [[Milos Gavrilovic|https://github.com/GaVrA]] - OUT OF DATE</td>
+        <td>[[Milos Gavrilovic|https://github.com/GaVrA]] - OUT OF DATE</td>
      </tr>
      <tr>
         <td>[[http://i.imgur.com/zjLy3.png]]</td>
         <td>Spanish</td>
         <td>[[es|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/es/LC_MESSAGES/messages.po]]</td>
-        <td> [[jorge-vitrubio|https://github.com/jorge-vitrubio]], [[Gonzalo González Mora|https://github.com/gonzalogm]], [[Guillermo Pascual|https://github.com/pasku]]</td>
+        <td>[[jorge-vitrubio|https://github.com/jorge-vitrubio]], [[Gonzalo González Mora|https://github.com/gonzalogm]], [[Guillermo Pascual|https://github.com/pasku]]</td>
      </tr>
   </tbody>
 </table>
