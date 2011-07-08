@@ -174,14 +174,14 @@
     # {% blocktrans %} Because X-UA-Compatible isn't sent to non-IE (to save header bytes), we need to inform proxies that content changes based on UA {% endblocktrans %}
     #
 
- or to brake it into multiple lines (where it makes sense):
+ or to break it into multiple lines (where it makes sense):
 
     # 
     # {% blocktrans %}Because X-UA-Compatible isn't sent to non-IE (to save header bytes),{% endblocktrans %}
     # {% blocktrans %} we need to inform proxies that content changes based on UA{% endblocktrans %}
     #
 
-### 2.4) try to surround only text in `{% blocktrans %}...{% endblocktrans %}` + brake it into multiple lines (were possible):
+### 2.4) try to surround only text in `{% blocktrans %}...{% endblocktrans %}` + break it into multiple lines (were possible):
   
  e.g:  for
 
