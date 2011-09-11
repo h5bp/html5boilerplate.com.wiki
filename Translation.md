@@ -66,7 +66,7 @@
         <td>Portuguese (Brazil)</td>
         <td>[[pt_BR|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/pt_BR/LC_MESSAGES/messages.po]]</td>
         <td>[[Marcos Coelho|https://github.com/marcoscoelho]]</td>
-        <td>OUT OF DATE</td>
+        <td>COMPLETED</td>
      </tr>
      <tr>
         <td>[[http://i.imgur.com/DvLNh.png]]</td>
