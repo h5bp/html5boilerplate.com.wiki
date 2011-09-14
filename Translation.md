@@ -194,9 +194,10 @@
   [[http://i.imgur.com/A4qOu.png|frame]]
 
   to solve the problem just ignore the part with the non-ASCII character
-     {% blocktrans %} You may ask though,{% endblocktrans %}< a href="http://html5boilerplate.com/docs
-     /#FAQs★do-i-need-to-upgrade-my-sites-to-a-new-version">{% blocktrans %}do I need to upgrade existing 
-     sites</a >? ....{% endblocktrans %}
+
+      {% blocktrans %} You may ask though,{% endblocktrans %}< a href="http://html5boilerplate.com/docs
+      /#FAQs★do-i-need-to-upgrade-my-sites-to-a-new-version">{% blocktrans %}do I need to upgrade existing 
+      sites</a >? ....{% endblocktrans %}
 
 ### 2.2) try to use character entities to display pre-defined non-ASCII characters 
 (more info about character entities: [[list of HTML character entities|http://code.google.com/p/doctype/wiki/CharacterEntities]] & [[character reference names that are supported by HTML|http://www.whatwg.org/specs/web-apps/current-work/multipage/named-character-references.html]])
