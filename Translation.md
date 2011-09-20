@@ -110,6 +110,14 @@
         <td>[[jorge-vitrubio|https://github.com/jorge-vitrubio]], [[Gonzalo González Mora|https://github.com/gonzalogm]], [[Guillermo Pascual|https://github.com/pasku]]</td>
         <td>OUT OF DATE</td>
      </tr>
+ <tr>
+        <td>???????</td>
+        <td>Spanish Latin America</td>
+        <td>[[http://es_VE.h5bp.com|http://es_VE.html5boilerplate.com/]]</td>
+        <td>[[es_VE|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/es_VE/LC_MESSAGES/messages.po]]</td>
+        <td>[[nestorrojas|https://github.com/nestorrojas]], [[rubenmedios|https://github.com/rubenmedios]]</td>
+        <td>JUST STARTING</td>
+     </tr>
   </tbody>
 </table>
 
