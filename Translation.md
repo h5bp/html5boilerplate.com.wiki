@@ -8,7 +8,7 @@
       <tr>
         <td>[[http://i.imgur.com/HMvS2.png]]</td>
         <td>Chinese</td>
-        <td></td>
+        <td>Not Available</td>
         <td>[[cn_PRC|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/cn_PRC/messages.po]]</td>
         <td>[[Shichuan|https://github.com/shichuan]]</td>
         <td>OUT OF DATE</td>
@@ -16,7 +16,7 @@
      <tr>  
         <td>[[http://i.imgur.com/sGwlD.png]]</td>
         <td>Danish</td>
-        <td></td>
+        <td>Not Available</td>
         <td>[[da_DK|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/da_DK/LC_MESSAGES/messages.po]]</td>
         <td>[[Daniel Hemmingsen|https://github.com/demenza]]</td>
         <td>OUT OF DATE</td>
@@ -111,9 +111,9 @@
         <td>OUT OF DATE</td>
      </tr>
  <tr>
-        <td>???????</td>
-        <td>Spanish Latin America</td>
-        <td>[[http://es_VE.h5bp.com|http://es_VE.html5boilerplate.com/]]</td>
+        <td>[[http://i.imgur.com/zKuqq.png]]</td>
+        <td>Spanish (Venezuela)</td>
+        <td>Not Available</td>
         <td>[[es_VE|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/es_VE/LC_MESSAGES/messages.po]]</td>
         <td>[[nestorrojas|https://github.com/nestorrojas]], [[rubenmedios|https://github.com/rubenmedios]]</td>
         <td>JUST STARTING</td>
