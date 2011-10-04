@@ -41,7 +41,7 @@
     # english last (including docs)
     cd html5boilerplate.com/html5boilerplate-site/ 
     git up
-    git submodule init && git submodule update
+    make docs
     make build && cd ../../
     
 
