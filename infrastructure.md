@@ -51,4 +51,6 @@
 ## updating the docs
 
     # has to happen from -site folder
-    cd src/docs/wiki-upstream/ && git pull origin master && cd ../../.. && make build
+    make docs
+
+also you need node, npm, and [h5bp-docs](https://github.com/mklabs/h5bp-docs) installed.
