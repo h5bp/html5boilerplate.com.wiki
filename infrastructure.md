@@ -1,4 +1,26 @@
-(this is mostly just for me)
+## our migratation
+
+we did this:
+
+* paulirish/html5boilerplate    `->`    h5bp/html5-boilerplate
+* paulirish/html5-boilerplate-server-configs    `->`    h5bp/server-configs
+* nimbupani/html5boilerplate-site   `->`   h5bp/html5boilerplate.com
+* shichuan/mobile-html5-boilerplate   `->`    h5bp/mobile-boilerplate
+
+and that in regex:
+
+```perl
+s/paulirish\/html5-boilerplate-server-configs/h5bp\/server-configs/g
+s/paulirish\/html5-boilerplate/h5bp\/html5-boilerplate/g
+s/nimbupani\/html5boilerplate-site/h5bp\/html5boilerplate\.com/g
+s/shichuan\/mobile-html5-boilerplate/h5bp\/mobile-boilerplate/g
+```
+### handy 
+
+```bash
+sed -i -e 's/paulirish\/html5-boilerplate/h5bp\/html5-boilerplate/' index.html
+sed -i -e 's/html5-boilerplate-server-configs/server-configs/' index.html
+```
 
 ## Setting up a new locale....  
 
@@ -19,9 +41,11 @@
       # LANGUAGES="en_US,de_DE,it,pt_BR,fr_FR,nl,he,sr,ru,es,ro_RO,ja"
       # from:   github.com/nimbupani/html5boilerplate-site/blob/master/Makefile#L10
 
+    # now update the makefile to only make just the one locale
+
     # kay you're all set
 
-
+    
 
 ## Updating all the sites.
 
