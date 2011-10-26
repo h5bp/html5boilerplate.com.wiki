@@ -22,6 +22,13 @@ sed -i -e 's/paulirish\/html5-boilerplate/h5bp\/html5-boilerplate/' index.html
 sed -i -e 's/html5-boilerplate-server-configs/server-configs/' index.html
 ```
 
+## primary .com site
+
+a `.build.sh` which is in the repo does the main work. (look at it): pulls latest, runs two make commands and keeps our mobile up to date.
+
+this happens once an hour. :) (including pulling latest documentation)
+
+
 ## Setting up a new locale....  
 
     # make the new subdomain.. cd into it.
