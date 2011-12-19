@@ -9,7 +9,7 @@
         <td>[[http://i.imgur.com/HMvS2.png]]</td>
         <td>Chinese</td>
         <td>Not Available</td>
-        <td>[[cn_PRC|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/cn_PRC/messages.po]]</td>
+        <td>[[cn_PRC|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/cn_PRC/LC_MESSAGES/messages.po]]</td>
         <td>[[Shichuan|https://github.com/shichuan]]</td>
         <td>OUT OF DATE</td>
      </tr>
@@ -17,7 +17,7 @@
         <td>[[http://i.imgur.com/sGwlD.png]]</td>
         <td>Danish</td>
         <td>Not Available</td>
-        <td>[[da_DK|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/da_DK/LC_MESSAGES/messages.po]]</td>
+        <td>[[da_DK|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/da_DK/LC_MESSAGES/messages.po]]</td>
         <td>[[Daniel Hemmingsen|https://github.com/demenza]]</td>
         <td>OUT OF DATE</td>
      </tr>
@@ -25,7 +25,7 @@
         <td>[[http://i.imgur.com/01s4j.png]]</td>
         <td>Dutch</td>
         <td>[[http://nl.h5bp.com|http://nl.html5boilerplate.com/]]</td>
-        <td>[[nl|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/nl/LC_MESSAGES/messages.po]]</td>
+        <td>[[nl|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/nl/LC_MESSAGES/messages.po]]</td>
         <td>[[Mathias Bynens|https://github.com/mathiasbynens]], [[Niels Bom|https://github.com/nielsbom]]</td>
         <td>OUT OF DATE</td>
      </tr>
@@ -33,7 +33,7 @@
         <td>[[http://i.imgur.com/vZjRb.png]]</td>
         <td>French</td>
         <td>[[http://fr.h5bp.com|http://fr.html5boilerplate.com/]]</td>
-        <td>[[fr_FR|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/fr_FR/LC_MESSAGES/messages.po]]</td>
+        <td>[[fr_FR|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/fr_FR/LC_MESSAGES/messages.po]]</td>
         <td>[[Zee-Julien|https://github.com/Zee-Julien]]</td>
         <td>OUT OF DATE</td>
      </tr>
@@ -41,7 +41,7 @@
         <td>[[http://i.imgur.com/TbLXL.png]]</td>
         <td>German</td>
         <td>[[http://de.h5bp.com|http://de.html5boilerplate.com/]]</td>
-        <td>[[de_DE|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/de_DE/LC_MESSAGES/messages.po]]</td>
+        <td>[[de_DE|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/de_DE/LC_MESSAGES/messages.po]]</td>
         <td>Julian Wachholz, [[lenzcom|https://github.com/lenzcom]], [[Mike West|https://github.com/mikewest]]</td>
         <td>OUT OF DATE</td>
      </tr>
@@ -49,7 +49,7 @@
         <td>[[http://i.imgur.com/gnpv7.png]]</td>
         <td>Hebrew</td>
         <td>[[http://he.h5bp.com|http://he.html5boilerplate.com/]]</td>
-        <td>[[he|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/he/LC_MESSAGES/messages.po]]</td>
+        <td>[[he|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/he/LC_MESSAGES/messages.po]]</td>
         <td>[[Lavi Perchik|https://github.com/laviperchik]]</td>
         <td>OUT OF DATE</td>
      </tr>
@@ -57,7 +57,7 @@
         <td>[[http://i.imgur.com/zDLTl.png]]</td>
         <td>Italian</td>
         <td>[[http://it.h5bp.com|http://it.html5boilerplate.com/]]</td>
-        <td>[[it|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/it/LC_MESSAGES/messages.po]]</td>
+        <td>[[it|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/it/LC_MESSAGES/messages.po]]</td>
         <td>[[Giulia Alfonsi|https://github.com/electricg]], [[skill83|https://github.com/skill83]]</td>
         <td>OUT OF DATE</td>
      </tr>
@@ -65,7 +65,7 @@
         <td>[[http://i.imgur.com/dTBjb.png]]</td>
         <td>Japanese</td>
         <td>[[http://jp.h5bp.com|http://jp.html5boilerplate.com/]]</td>
-        <td>[[ja|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/ja/LC_MESSAGES/messages.po]]</td>
+        <td>[[ja|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/ja/LC_MESSAGES/messages.po]]</td>
         <td>[[Yuya Saito|https://github.com/studiomohawk]]</td>
         <td>OUT OF DATE</td>
      </tr>
@@ -73,7 +73,7 @@
         <td>[[http://i.imgur.com/g5L7k.png]]</td>
         <td>Portuguese (Brazil)</td>
         <td>[[http://br.h5bp.com|http://br.html5boilerplate.com/]]</td>
-        <td>[[pt_BR|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/pt_BR/LC_MESSAGES/messages.po]]</td>
+        <td>[[pt_BR|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/pt_BR/LC_MESSAGES/messages.po]]</td>
         <td>[[Marcos Coelho|https://github.com/marcoscoelho]]</td>
         <td>Completed</td>
      </tr>
@@ -81,7 +81,7 @@
         <td>[[http://i.imgur.com/DvLNh.png]]</td>
         <td>Romanian</td>
         <td>[[http://ro.h5bp.com|http://ro.html5boilerplate.com/]]</td>
-        <td>[[ro_RO|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/ro_RO/LC_MESSAGES/messages.po]]</td>
+        <td>[[ro_RO|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/ro_RO/LC_MESSAGES/messages.po]]</td>
         <td>[[alrra|https://github.com/alrra]]</td>
         <td>OUT OF DATE</td>
      </tr>
@@ -90,7 +90,7 @@
           <td>[[http://i.imgur.com/d1cTa.png]]</td>
           <td>Russian</td>
           <td>[[http://ru.h5bp.com|http://ru.html5boilerplate.com/]]</td>
-          <td>[[ru|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/ru/LC_MESSAGES/messages.po]]</td>
+          <td>[[ru|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/ru/LC_MESSAGES/messages.po]]</td>
           <td>[[Anton Kovalyov|https://github.com/antonkovalyov]]</td>
           <td>OUT OF DATE</td>
       </tr>
@@ -98,7 +98,7 @@
         <td>[[http://i.imgur.com/Pu4RV.png]]</td>
         <td>Serbian</td>
         <td>[[http://sr.h5bp.com|http://sr.html5boilerplate.com/]]</td>
-        <td>[[sr|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/sr/LC_MESSAGES/messages.po]]</td>
+        <td>[[sr|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/sr/LC_MESSAGES/messages.po]]</td>
         <td>[[Milos Gavrilovic|https://github.com/GaVrA]]</td>
         <td>OUT OF DATE</td>
      </tr>
@@ -106,17 +106,9 @@
         <td>[[http://i.imgur.com/zjLy3.png]]</td>
         <td>Spanish</td>
         <td>[[http://es.h5bp.com|http://es.html5boilerplate.com/]]</td>
-        <td>[[es|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/es/LC_MESSAGES/messages.po]]</td>
-        <td>[[jorge-vitrubio|https://github.com/jorge-vitrubio]], [[Gonzalo González Mora|https://github.com/gonzalogm]], [[Guillermo Pascual|https://github.com/pasku]]</td>
+        <td>[[es|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/es/LC_MESSAGES/messages.po]]</td>
+        <td>[[jorge-vitrubio|https://github.com/jorge-vitrubio]], [[Gonzalo González Mora|https://github.com/gonzalogm]], [[manuelfdo|https://github.com/manuelfdo]] [[Guillermo Pascual|https://github.com/pasku]]</td>
         <td>OUT OF DATE</td>
-     </tr>
- <tr>
-        <td>[[http://i.imgur.com/zKuqq.png]]</td>
-        <td>Spanish (Venezuela)</td>
-        <td>Not Available</td>
-        <td>[[es_VE|https://github.com/nimbupani/html5boilerplate-site/blob/master/locale/es_VE/LC_MESSAGES/messages.po]]</td>
-        <td>[[nestorrojas|https://github.com/nestorrojas]], [[rubenmedios|https://github.com/rubenmedios]]</td>
-        <td>JUST STARTING</td>
      </tr>
   </tbody>
 </table>
