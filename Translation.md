@@ -107,7 +107,7 @@
         <td>Spanish</td>
         <td>[[http://es.h5bp.com|http://es.html5boilerplate.com/]]</td>
         <td>[[es|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/es/LC_MESSAGES/messages.po]]</td>
-        <td>[[jorge-vitrubio|https://github.com/jorge-vitrubio]], [[Gonzalo González Mora|https://github.com/gonzalogm]], [[manuelfdo|https://github.com/manuelfdo]] [[Guillermo Pascual|https://github.com/pasku]]</td>
+        <td>[[Jorge del Casar|https://github.com/jorgecasar]], [[jorge-vitrubio|https://github.com/jorge-vitrubio]], [[Gonzalo González Mora|https://github.com/gonzalogm]], [[manuelfdo|https://github.com/manuelfdo]], [[Guillermo Pascual|https://github.com/pasku]]</td>
         <td>OUT OF DATE</td>
      </tr>
   </tbody>
