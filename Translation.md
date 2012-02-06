@@ -2,7 +2,7 @@
 
 <table>
   <thead>
-     <tr><th>Flag</th><th>Language</th><th>URL</th><th>messages.po location</th><th>Translators</th><th>Status (v2.0)</th></tr>
+     <tr><th>Flag</th><th>Language</th><th>URL</th><th>messages.po location</th><th>Translators</th><th>Status (v3.0)</th></tr>
   </thead>
   <tbody>
       <tr>
@@ -75,7 +75,7 @@
         <td>[[http://br.h5bp.com|http://br.html5boilerplate.com/]]</td>
         <td>[[pt_BR|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/pt_BR/LC_MESSAGES/messages.po]]</td>
         <td>[[Marcos Coelho|https://github.com/marcoscoelho]]</td>
-        <td>Completed</td>
+        <td>OUT OF DATE</td>
      </tr>
      <tr>
         <td>[[http://i.imgur.com/DvLNh.png]]</td>
