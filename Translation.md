@@ -83,7 +83,7 @@
         <td>[[http://ro.h5bp.com|http://ro.html5boilerplate.com/]]</td>
         <td>[[ro_RO|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/ro_RO/LC_MESSAGES/messages.po]]</td>
         <td>[[alrra|https://github.com/alrra]]</td>
-        <td>OUT OF DATE</td>
+        <td>COMPLETED</td>
      </tr>
       </tr>
         <tr>
