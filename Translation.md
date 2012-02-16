@@ -67,7 +67,7 @@
         <td>[[http://jp.h5bp.com|http://jp.html5boilerplate.com/]]</td>
         <td>[[ja|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/ja/LC_MESSAGES/messages.po]]</td>
         <td>[[Ryuichi Okumura|https://github.com/okuryu]], [[Yuya Saito|https://github.com/studiomohawk]]</td>
-        <td>OUT OF DATE</td>
+        <td>COMPLETED</td>
      </tr>
      <tr>
         <td>[[http://i.imgur.com/g5L7k.png]]</td>
