@@ -79,6 +79,17 @@ this happens once an hour. :) (including pulling latest documentation)
     # optionally update the demo site 
     cd demo.html5boilerplate.com/html5-boilerplate  && git up && cd ../../
 
+## js to update download links everywhere
+
+```js
+$('<div>').load('http://html5boilerplate.com/index.html .dwn', function(){ 
+	var links = $(this).find('a');
+	var down = $('.dwn a');
+	down.eq(0).attr('href', links.eq(0).attr('href'));
+	down.eq(1).attr('href', links.eq(1).attr('href'));
+ });
+```
+
 ## updating the docs
 
     # has to happen from -site folder
