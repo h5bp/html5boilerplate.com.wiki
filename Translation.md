@@ -77,15 +77,7 @@
         <td>[[Marcos Coelho|https://github.com/marcoscoelho]]</td>
         <td>OUT OF DATE</td>
      </tr>
-     <tr>
-        <td>[[http://i.imgur.com/DvLNh.png]]</td>
-        <td>Romanian</td>
-        <td>[[http://ro.h5bp.com|http://ro.html5boilerplate.com/]]</td>
-        <td>[[ro_RO|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/ro_RO/LC_MESSAGES/messages.po]]</td>
-        <td>[[alrra|https://github.com/alrra]]</td>
-        <td>COMPLETED</td>
      </tr>
-      </tr>
         <tr>
           <td>[[http://i.imgur.com/d1cTa.png]]</td>
           <td>Russian</td>
