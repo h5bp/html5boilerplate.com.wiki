@@ -1,5 +1,5 @@
 ##  Translation status:
-Slovak and Czech translation
+
 <table>
   <thead>
      <tr><th>Flag</th><th>Language</th><th>URL</th><th>messages.po location</th><th>Translators</th><th>Status (v3.0)</th></tr>
