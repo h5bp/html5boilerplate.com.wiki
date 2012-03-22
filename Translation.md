@@ -1,5 +1,5 @@
 ##  Translation status:
-
+Slovak and Czech translation
 <table>
   <thead>
      <tr><th>Flag</th><th>Language</th><th>URL</th><th>messages.po location</th><th>Translators</th><th>Status (v3.0)</th></tr>
@@ -12,6 +12,14 @@
         <td>[[cn_PRC|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/cn_PRC/LC_MESSAGES/messages.po]]</td>
         <td>[[Shichuan|https://github.com/shichuan]]</td>
         <td>OUT OF DATE</td>
+     </tr>
+     <tr>
+        <td>[[http://i.imgur.com/9pQOE.png]]</td>
+        <td>Czech</td>
+        <td>Not Available</td>
+        <td>[[cs_CZ|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/cs_CZ/LC_MESSAGES/messages.po]]</td>
+        <td>[[Matej Janovčík|https://github.com/Zetberg]]</td>
+        <td>IN PROGRESS</td>
      </tr>
      <tr>  
         <td>[[http://i.imgur.com/sGwlD.png]]</td>
@@ -93,6 +101,14 @@
         <td>[[sr|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/sr/LC_MESSAGES/messages.po]]</td>
         <td>[[Milos Gavrilovic|https://github.com/GaVrA]]</td>
         <td>OUT OF DATE</td>
+     </tr>
+     <tr>
+        <td>[[http://i.imgur.com/ynMRX.png]]</td>
+        <td>Slovak</td>
+        <td>Not Available</td>
+        <td>[[sk_SK|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/sk_SK/LC_MESSAGES/messages.po]]</td>
+        <td>[[Matej Janovčík|https://github.com/Zetberg]]</td>
+        <td>IN PROGRESS</td>
      </tr>
      <tr>
         <td>[[http://i.imgur.com/zjLy3.png]]</td>
