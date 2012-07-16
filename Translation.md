@@ -78,6 +78,14 @@
         <td>COMPLETED</td>
      </tr>
      <tr>
+        <td>[[http://i.imgur.com/sCNt8.png]]</td>
+        <td>Korean</td>
+        <td>Not Available</td>
+        <td>[[ko|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/ko/LC_MESSAGES/messages.po]]</td>
+        <td>[[Juntai Park|https://github.com/rkJun]]</td>
+        <td>COMPLETED</td>
+     </tr>
+     <tr>
         <td>[[http://i.imgur.com/g5L7k.png]]</td>
         <td>Portuguese (Brazil)</td>
         <td>[[http://br.h5bp.com|http://br.html5boilerplate.com/]]</td>
