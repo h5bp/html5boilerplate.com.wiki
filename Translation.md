@@ -80,7 +80,7 @@
      <tr>
         <td>[[http://i.imgur.com/sCNt8.png]]</td>
         <td>Korean</td>
-        <td>Not Available</td>
+        <td>[[http://ko.h5bp.com|http://ko.html5boilerplate.com/]]</td>
         <td>[[ko|https://github.com/h5bp/html5boilerplate.com/blob/master/locale/ko/LC_MESSAGES/messages.po]]</td>
         <td>[[Juntai Park|https://github.com/rkJun]]</td>
         <td>COMPLETED</td>
