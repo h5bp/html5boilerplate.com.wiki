@@ -80,3 +80,7 @@
     by:
      * fetching the latest changes from the different repositories 
      * executing the build process (where applicable)
+
+### URLs
+
+We also own [html5-boilerplate.com](http://html5-boilerplate.com/). It redirects to html5boilerplate.com. It is administrated by Hans.
