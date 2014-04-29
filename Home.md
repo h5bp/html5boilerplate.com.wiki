@@ -3,7 +3,7 @@
 * http://h5bp.com/ (owner: [@paulirish](https://github.com/paulirish/) ~ redirects to: http://html5boilerplate.com/)
 * http://html5-boilerplate.com/ (owner: [@drublic](https://github.com/drublic/) ~ redirects to: http://html5boilerplate.com/)
 * http://html5boilerplate.com/ (owner: [@paulirish](https://github.com/paulirish/))
-* http://mobileboilerplate.com (owner: [unknown](https://github.com/h5bp/mobileboilerplate.com/issues/1) ~ redirects to: http://html5boilerplate.com/mobile/)
+* http://mobileboilerplate.com (owner: [unknown](https://github.com/h5bp/mobileboilerplate.com/issues/1))
 
 # Server Information:
 
@@ -30,7 +30,7 @@
   #### `demo.html5boilerplate.com/`
 
   * contains the code from the [master](https://github.com/h5bp/html5-boilerplate/tree/master) branch of the [`html5-boilerplate`](https://github.com/h5bp/html5-boilerplate) repository
-  * content is updated when `update-h5bp.sh` is executed
+  * content is updated when the `update-h5bp.sh` is executed
 
   #### `h5bp.com/`
   * contains [@mathiasbynens](https://github.com/mathiasbynens/)'s [php-url-shortener](https://github.com/mathiasbynens/php-url-shortener) that handles most of the short URL redirects (`http://h5bp.com/<path>`), e.g.:
@@ -57,10 +57,10 @@
   #### `html5boilerplate.com/`
 
   * contains in:
-     * `/html5boilerplate.com/` the code from the [master](https://github.com/h5bp/html5boilerplate.com/tree/master) branch of the [`html5boilerplate.com`](https://github.com/h5bp/html5boilerplate.com) repository
+     * `/html5boilerplate.com/` the code from the [server-content](https://github.com/h5bp/html5boilerplate.com/tree/server-content) branch of the [`html5boilerplate.com`](https://github.com/h5bp/html5boilerplate.com) repository
      * `/mobileboilerplate.com/` the code from the [master](https://github.com/h5bp/mobileboilerplate.com/tree/master) branch of the [`mobileboilerplate.com`](https://github.com/h5bp/mobileboilerplate.com) repository
-
-        (the content from both `/html5boilerplate.com/` and `/mobileboilerplate.com/` is updated when `update-h5bp.sh` is executed)
+     
+        (The content from both `/html5boilerplate.com/` and `/mobileboilerplate.com/` is updated when `update-h5bp.sh` is executed. Additionally, for /mobileboilerplate.com/ the build step is also run whenever `update-h5bp.sh` is executed )
 
   * contains a `.htaccess` file that:
     *  handles the following redirects (required for legacy reasons):
@@ -75,7 +75,7 @@
 
          *  `http://html5boilerplate.com/mobile/` to `/mobileboilerplate.com/dist/` (we use `http://html5boilerplate.com/mobile/` because `http://mobileboilerplate.com` automatically redirects to it, and we [do not currently have access to `http://mobileboilerplate.com`](https://github.com/h5bp/mobileboilerplate.com/issues/1))
 
-         *  everything else to `/html5boilerplate.com/dist/`
+         *  everything else to `/html5boilerplate.com/`
 
   #### `update-h5bp.sh`
 
@@ -87,5 +87,6 @@
      * [`http://mobileboilerplate.com`](http://mobileboilerplate.com)
 
     by:
+
      * fetching the latest changes from the different repositories
      * executing the build process (where applicable)
