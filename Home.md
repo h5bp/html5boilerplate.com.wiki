@@ -60,7 +60,7 @@
      * `/html5boilerplate.com/` the code from the [server-content](https://github.com/h5bp/html5boilerplate.com/tree/server-content) branch of the [`html5boilerplate.com`](https://github.com/h5bp/html5boilerplate.com) repository
      * `/mobileboilerplate.com/` the code from the [master](https://github.com/h5bp/mobileboilerplate.com/tree/master) branch of the [`mobileboilerplate.com`](https://github.com/h5bp/mobileboilerplate.com) repository
      
-        (The content from both `/html5boilerplate.com/` and `/mobileboilerplate.com/` is updated when `update-h5bp.sh` is executed. Additionally, for /mobileboilerplate.com/ the build step is also run whenever `update-h5bp.sh` is executed )
+        (The content from both `/html5boilerplate.com/` and `/mobileboilerplate.com/` is updated when `update-h5bp.sh` is executed. Additionally, for `/mobileboilerplate.com/` the build step is also run whenever `update-h5bp.sh` is executed)
 
   * contains a `.htaccess` file that:
     *  handles the following redirects (required for legacy reasons):
