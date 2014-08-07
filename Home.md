@@ -29,7 +29,7 @@
 
   #### `demo.html5boilerplate.com/`
 
-  * contains the code from the [master](https://github.com/h5bp/html5-boilerplate/tree/master) branch of the [`html5-boilerplate`](https://github.com/h5bp/html5-boilerplate) repository
+  * contains the code from the [`dist`](https://github.com/h5bp/html5-boilerplate/tree/master/dist) directory of the [`html5-boilerplate`](https://github.com/h5bp/html5-boilerplate) repository
   * the content is updated when the `update-h5bp.sh` is executed
 
   #### `h5bp.com/`
