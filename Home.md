@@ -78,7 +78,7 @@
 
   #### `update-h5bp.sh`
 
-  * is executed every 20 minutes
+  * is executed every 20 minutes by a cron job that Paul owns
   * updates the content for:
 
      * [`http://demo.html5boilerplate.com`](http://demo.html5boilerplate.com)
