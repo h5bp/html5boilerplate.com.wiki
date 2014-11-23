@@ -68,7 +68,8 @@
       | Slug | URL |
 |:---|:---|
 | /docs/changelog/ | https://github.com/h5bp/html5-boilerplate/blob/master/CHANGELOG.md |
-| /docs/\<anything\> | https://github.com/h5bp/html5-boilerplate/blob/master/doc/TOC.md |
+| /docs/? | https://github.com/h5bp/html5-boilerplate/blob/master/dist/doc/TOC.md |
+| /docs/\<anything\> | https://github.com/h5bp/html5-boilerplate/blob/master/dist/doc/TOC.md |
 | /html5boilerplate-site | http://html5boilerplate.com/ |
 
      * maps:
