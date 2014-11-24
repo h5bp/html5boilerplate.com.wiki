@@ -57,8 +57,8 @@
   #### `html5boilerplate.com/`
 
   * contains in:
-     * `/html5boilerplate/` the code from the [server-content](https://github.com/h5bp/html5boilerplate.com/tree/server-content) branch of the [`html5boilerplate.com`](https://github.com/h5bp/html5boilerplate.com) repository
-     * `/mobileboilerplate/` the code from the [server-content](https://github.com/h5bp/html5boilerplate.com-mobile/tree/server-content) branch of the [`html5boilerplate.com-mobile`](https://github.com/h5bp/html5boilerplate.com-mobile) repository
+     * `/html5boilerplate/` the code from the [`gh-pages`](https://github.com/h5bp/html5boilerplate.com/tree/gh-pages) branch of the [`html5boilerplate.com`](https://github.com/h5bp/html5boilerplate.com) repository
+     * `/mobileboilerplate/` the code from the [`gh-pages`](https://github.com/h5bp/html5boilerplate.com-mobile/tree/gh-pages) branch of the [`html5boilerplate.com-mobile`](https://github.com/h5bp/html5boilerplate.com-mobile) repository
 
    * the content from both `/html5boilerplate/` and `/mobileboilerplate/` is updated when `update-h5bp.sh` is executed
 
