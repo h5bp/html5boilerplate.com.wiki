@@ -1,9 +1,7 @@
 # Domains
 
-* http://h5bp.com/ (owner: [@paulirish](https://github.com/paulirish/) ~ redirects to: http://html5boilerplate.com/)
-EXPIRED
-* http://html5-boilerplate.com/ (owner: [@drublic](https://github.com/drublic/) ~ redirects to: http://html5boilerplate.com/)
-* http://html5boilerplate.com/ (owner: [@paulirish](https://github.com/paulirish/))
+* http://html5-boilerplate.com/ (owner: [@drublic](https://github.com/drublic/) ~ redirects to: https://html5boilerplate.com/)
+* https://html5boilerplate.com/ (owner: [@paulirish](https://github.com/paulirish/))
 
 
 # Server Information:
