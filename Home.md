@@ -10,7 +10,7 @@
 * __Owner__: [@paulirish](https://github.com/paulirish/) ([@mathiasbynens](https://github.com/mathiasbynens/) also has access to it)
 * __Directory structure__:
 
-  ```text
+```text
 /home/aurgasm/
    ├── demo.html5boilerplate.com/
    ├── h5bp.com/
